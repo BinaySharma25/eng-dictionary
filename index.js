@@ -11,8 +11,7 @@ async function fetchAPI(word) {
         infoText.style.display = "block";
         meaningCo.style.display = "none";
         infoText.innerText = `Searching the meaning for ${word}`;
-        const url = `https://api.dictionaryapi.dev/api/v2/entries/en/${word}`;
-        const result = await fetch(url).then((res)=>res.json());
+    
 
         if(result.title){
             infoText.style.display = "none";
@@ -42,4 +41,5 @@ inputEL.addEventListener("keyup", (e) => {
         fetchAPI(e.target.value);
     }
 });
+
 
